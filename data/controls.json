@@ -1,0 +1,238 @@
+{
+  "controls": [
+    {
+      "id": "Q01",
+      "question": "Is one named person responsible for security?",
+      "fix": "Name one person and write down what they are responsible for.",
+      "effort": "low",
+      "csf": ["GV.RR-02"],
+      "iso": ["A.5.2"]
+    },
+    {
+      "id": "Q02",
+      "question": "Is there a short written security policy that staff have read?",
+      "fix": "Write a policy of one or two pages and have every person confirm they read it.",
+      "effort": "low",
+      "csf": ["GV.PO-01"],
+      "iso": ["A.5.1"]
+    },
+    {
+      "id": "Q03",
+      "question": "Do you know which privacy laws and customer contracts apply to your data?",
+      "fix": "List the laws and contract terms that apply, and who checks each of them.",
+      "effort": "medium",
+      "csf": ["GV.OC-03"],
+      "iso": ["A.5.31", "A.5.34"]
+    },
+    {
+      "id": "Q04",
+      "question": "Do you have a list of suppliers that hold your data, and does each contract cover security?",
+      "fix": "List the suppliers, mark the important ones, and add security and breach terms to their contracts.",
+      "effort": "medium",
+      "csf": ["GV.SC-04", "GV.SC-05"],
+      "iso": ["A.5.19", "A.5.20"]
+    },
+    {
+      "id": "Q05",
+      "question": "Is there an up-to-date list of laptops, phones, servers and software?",
+      "fix": "Make one list with an owner for each item and check it every three months.",
+      "effort": "low",
+      "csf": ["ID.AM-01", "ID.AM-02"],
+      "iso": ["A.5.9"]
+    },
+    {
+      "id": "Q06",
+      "question": "Do you know where customer and staff data is kept?",
+      "fix": "List each kind of personal data, where it is kept and who can open it.",
+      "effort": "medium",
+      "csf": ["ID.AM-07"],
+      "iso": ["A.5.9", "A.5.12"]
+    },
+    {
+      "id": "Q07",
+      "question": "Do you check for known security holes at least once a month?",
+      "fix": "Run a vulnerability scan every month and record what was fixed.",
+      "effort": "medium",
+      "csf": ["ID.RA-01"],
+      "iso": ["A.8.8"]
+    },
+    {
+      "id": "Q08",
+      "question": "Does each person have their own account, with no shared logins?",
+      "fix": "Replace shared logins with one account for each person.",
+      "effort": "low",
+      "csf": ["PR.AA-01"],
+      "iso": ["A.5.16"]
+    },
+    {
+      "id": "Q09",
+      "question": "Is multi-factor login on for email, admin accounts and remote access?",
+      "fix": "Turn on multi-factor login, starting with email and admin accounts.",
+      "effort": "low",
+      "csf": ["PR.AA-03"],
+      "iso": ["A.8.5"]
+    },
+    {
+      "id": "Q10",
+      "question": "Do people have only the access they need, and is it reviewed?",
+      "fix": "Remove extra rights, limit admin accounts, and review access every three months.",
+      "effort": "medium",
+      "csf": ["PR.AA-05"],
+      "iso": ["A.5.15", "A.5.18", "A.8.2"]
+    },
+    {
+      "id": "Q11",
+      "question": "Is access removed on the day someone leaves?",
+      "fix": "Use a leaving checklist: close accounts, change shared secrets, collect devices.",
+      "effort": "low",
+      "csf": ["PR.AA-05", "GV.RR-04"],
+      "iso": ["A.5.18", "A.6.5"]
+    },
+    {
+      "id": "Q12",
+      "question": "Do staff get security training every year, including fake emails (phishing)?",
+      "fix": "Give short training to new staff and to everyone once a year.",
+      "effort": "low",
+      "csf": ["PR.AT-01"],
+      "iso": ["A.6.3"]
+    },
+    {
+      "id": "Q13",
+      "question": "Are laptops and phones encrypted?",
+      "fix": "Turn on disk encryption on every laptop and phone.",
+      "effort": "low",
+      "csf": ["PR.DS-01"],
+      "iso": ["A.8.1", "A.8.24"]
+    },
+    {
+      "id": "Q14",
+      "question": "Do your website and email use encryption when data is sent?",
+      "fix": "Use https everywhere and require TLS for email.",
+      "effort": "low",
+      "csf": ["PR.DS-02"],
+      "iso": ["A.8.24"]
+    },
+    {
+      "id": "Q15",
+      "question": "Is important data backed up, with one copy that an attacker cannot delete?",
+      "fix": "Back up every day and keep one copy offline or locked against changes.",
+      "effort": "medium",
+      "csf": ["PR.DS-11"],
+      "iso": ["A.8.13"]
+    },
+    {
+      "id": "Q16",
+      "question": "Have you restored a backup as a test in the last six months?",
+      "fix": "Restore a real backup twice a year and write down how long it took.",
+      "effort": "low",
+      "csf": ["PR.DS-11", "RC.RP-03"],
+      "iso": ["A.8.13", "A.5.30"]
+    },
+    {
+      "id": "Q17",
+      "question": "Are security updates installed within two weeks?",
+      "fix": "Turn on automatic updates and replace software that no longer gets them.",
+      "effort": "low",
+      "csf": ["PR.PS-02"],
+      "iso": ["A.8.8", "A.8.19"]
+    },
+    {
+      "id": "Q18",
+      "question": "Is malware protection on every computer, with alerts that someone sees?",
+      "fix": "Turn on malware protection everywhere and send alerts to a named person.",
+      "effort": "low",
+      "csf": ["DE.CM-09"],
+      "iso": ["A.8.7"]
+    },
+    {
+      "id": "Q19",
+      "question": "Are logins and admin actions logged, and does someone look at them?",
+      "fix": "Keep logs for at least 90 days and check the alerts every week.",
+      "effort": "medium",
+      "csf": ["PR.PS-04", "DE.AE-02"],
+      "iso": ["A.8.15", "A.8.16"]
+    },
+    {
+      "id": "Q20",
+      "question": "Is the network protected by a firewall, with guest Wi-Fi kept separate?",
+      "fix": "Close ports that are not needed and put guests on their own network.",
+      "effort": "medium",
+      "csf": ["PR.IR-01"],
+      "iso": ["A.8.20", "A.8.22"]
+    },
+    {
+      "id": "Q21",
+      "question": "Is there a written plan for a security incident, with names and phone numbers?",
+      "fix": "Write a one-page plan: who decides, who is called, what is switched off first.",
+      "effort": "low",
+      "csf": ["ID.IM-04", "RS.MA-01"],
+      "iso": ["A.5.24", "A.5.26"]
+    },
+    {
+      "id": "Q22",
+      "question": "Does staff know how to report a problem, and do you know whom you must tell after a breach?",
+      "fix": "Give staff one address for reports and list the customers and authorities you must tell.",
+      "effort": "low",
+      "csf": ["RS.CO-02"],
+      "iso": ["A.6.8", "A.5.24"]
+    }
+  ],
+  "risks": [
+    {
+      "id": "R1",
+      "title": "Ransomware stops the business",
+      "likelihood": 4,
+      "impact": 5,
+      "prevented_by": {"Q09": 3, "Q17": 2, "Q18": 2, "Q07": 1, "Q12": 1, "Q20": 1},
+      "limited_by": {"Q15": 3, "Q16": 2, "Q21": 1}
+    },
+    {
+      "id": "R2",
+      "title": "Someone takes over an email or admin account",
+      "likelihood": 5,
+      "impact": 4,
+      "prevented_by": {"Q09": 3, "Q08": 2, "Q12": 1},
+      "limited_by": {"Q10": 2, "Q19": 1, "Q21": 1}
+    },
+    {
+      "id": "R3",
+      "title": "Customer or staff data is leaked",
+      "likelihood": 4,
+      "impact": 5,
+      "prevented_by": {"Q09": 2, "Q10": 2, "Q04": 1, "Q06": 1, "Q07": 1, "Q14": 1},
+      "limited_by": {"Q03": 1, "Q19": 1, "Q21": 1, "Q22": 1}
+    },
+    {
+      "id": "R4",
+      "title": "A laptop or phone is lost or stolen",
+      "likelihood": 4,
+      "impact": 4,
+      "prevented_by": {"Q02": 1, "Q05": 1},
+      "limited_by": {"Q13": 3, "Q15": 1}
+    },
+    {
+      "id": "R5",
+      "title": "A former employee still has access",
+      "likelihood": 4,
+      "impact": 3,
+      "prevented_by": {"Q11": 3, "Q08": 2, "Q05": 1},
+      "limited_by": {"Q10": 1, "Q19": 1}
+    },
+    {
+      "id": "R6",
+      "title": "A supplier has a breach or stops working",
+      "likelihood": 3,
+      "impact": 4,
+      "prevented_by": {"Q04": 1},
+      "limited_by": {"Q15": 2, "Q06": 1, "Q21": 1}
+    },
+    {
+      "id": "R7",
+      "title": "A law or customer contract is broken",
+      "likelihood": 3,
+      "impact": 4,
+      "prevented_by": {"Q03": 3, "Q01": 1, "Q02": 1, "Q06": 1},
+      "limited_by": {"Q03": 1, "Q21": 1, "Q22": 1}
+    }
+  ]
+}

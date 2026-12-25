@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+/answers.csv
+/report.md
+/risk-register.csv
+/result/

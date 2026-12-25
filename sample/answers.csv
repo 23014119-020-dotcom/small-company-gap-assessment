@@ -1,0 +1,23 @@
+id,question,answer,note
+Q01,Is one named person responsible for security?,partly,"The owner decides, but nothing is written down"
+Q02,Is there a short written security policy that staff have read?,no,
+Q03,Do you know which privacy laws and customer contracts apply to your data?,unknown,Nobody has checked
+Q04,"Do you have a list of suppliers that hold your data, and does each contract cover security?",partly,"There is a list, but contracts do not mention security"
+Q05,"Is there an up-to-date list of laptops, phones, servers and software?",partly,"Laptops are listed, software is not"
+Q06,Do you know where customer and staff data is kept?,partly,"Orders are in the shop system, old exports are on laptops"
+Q07,Do you check for known security holes at least once a month?,no,
+Q08,"Does each person have their own account, with no shared logins?",no,The support team shares one login
+Q09,"Is multi-factor login on for email, admin accounts and remote access?",partly,"On for the shop admin, off for email"
+Q10,"Do people have only the access they need, and is it reviewed?",no,Eight of twelve people are admins
+Q11,Is access removed on the day someone leaves?,partly,"Done, but often some days late"
+Q12,"Do staff get security training every year, including fake emails (phishing)?",no,
+Q13,Are laptops and phones encrypted?,yes,Checked on all laptops
+Q14,Do your website and email use encryption when data is sent?,yes,
+Q15,"Is important data backed up, with one copy that an attacker cannot delete?",partly,"Daily backup, but on the same account"
+Q16,Have you restored a backup as a test in the last six months?,no,Never tried
+Q17,Are security updates installed within two weeks?,yes,Automatic updates are on
+Q18,"Is malware protection on every computer, with alerts that someone sees?",yes,
+Q19,"Are logins and admin actions logged, and does someone look at them?",no,
+Q20,"Is the network protected by a firewall, with guest Wi-Fi kept separate?",not needed,No office network. Everyone works from home with cloud services
+Q21,"Is there a written plan for a security incident, with names and phone numbers?",no,
+Q22,"Does staff know how to report a problem, and do you know whom you must tell after a breach?",no,
